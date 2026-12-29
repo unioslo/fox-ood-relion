@@ -28,7 +28,7 @@ script:
               <%- case global_fox_alacarte -%>
                 <%- when 'RTX30' -%>
                   "--partition=accel",
-                  "--gres=gpu:rtx30:<%= ec_gpus.to_i %>",
+                  "--gres=gpu:rtx_3090:<%= ec_gpus.to_i %>",
                 <%- when 'A100-40' -%>
                   "--partition=accel",
                   "--gres=gpu:a100:<%= ec_gpus.to_i %>",
